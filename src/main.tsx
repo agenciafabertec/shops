@@ -10,7 +10,7 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<App />} />
-        <Route path="/admin" element={<Admin />} />
+        <Route path="/painel" element={<Admin />} /> {/* <- trocado */}
       </Routes>
     </BrowserRouter>
   </React.StrictMode>
